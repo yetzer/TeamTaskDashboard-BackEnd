@@ -1,0 +1,33 @@
+## Errores y archivos de usuario de Visual Studio
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Carpetas de salida (Binarios de compilación)
+bin/
+obj/
+
+## Archivos de publicación
+publish/
+
+## Entity Framework Core (Migraciones y logs)
+*.log
+*.db
+
+## Configuración local (¡IMPORTANTE! No subir secretos)
+appsettings.Development.json
+appsettings.Local.json
+
+## Herramientas de .NET Core
+.dotnet/
+project.lock.json
+project.fragment.lock.json
+
+## Archivos del Sistema Operativo
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
